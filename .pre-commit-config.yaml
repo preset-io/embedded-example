@@ -46,3 +46,8 @@ repos:
         entry: pylint --disable=use-implicit-booleaness-not-comparison,fixme,duplicate-code
         language: system
         types: [python]
+
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.29.1
+    hooks:
+      - id: gitleaks
